@@ -1,5 +1,9 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 .
 =======
 d
 >>>>>>> cf48cee (function 개발중)
+=======
+d
+>>>>>>> origin/function
